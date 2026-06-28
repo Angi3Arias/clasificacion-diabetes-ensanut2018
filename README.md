@@ -182,4 +182,4 @@ python MODELOS/scripts/entrenar_modelos.py --experimento balanceado --sobrescrib
 python MODELOS/COMPARACION/scripts/comparar_experimentos.py --sobrescribir
 ```
 
-La guia para redactar el informe o articulo esta en `INVESTIGACION.md`.
+
