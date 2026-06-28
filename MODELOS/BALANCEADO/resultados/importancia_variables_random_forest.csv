@@ -1,0 +1,15 @@
+﻿variable,importancia
+edad,0.16023783639125727
+insulina_serica_miu_ml,0.1235986608735683
+IMC,0.10909039786813475
+trigliceridos_mgdl,0.10394217425903833
+pas_promedio,0.08533971004123998
+colesterol_mgdl,0.0822175209369207
+colesterol_hdl_mgdl,0.08008488166785199
+pad_promedio,0.07690848251302136
+colesterol_ldl_mgdl,0.07308144632213256
+antec_familiar_diabetes_hermano,0.036297121595348404
+dx_hipertension,0.0190071182726261
+antec_familiar_diabetes_madre,0.017471494079616533
+sexo,0.017079940693502736
+antec_familiar_diabetes_padre,0.015643214485740773
